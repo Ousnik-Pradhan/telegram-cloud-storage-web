@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6C50F6" />
+  <script>
+    (function () {
+      var ids = ['lavender-press','newsprint','night-edition','gazette-mono','swiss-poster','forest-ochre','riso-pastel'];
+      var t = 'lavender-press';
+      try { var s = localStorage.getItem('folio.theme.v1'); if (ids.indexOf(s) > -1) t = s; } catch (e) {}
+      document.documentElement.setAttribute('data-theme', t);
+      if (t === 'night-edition') document.documentElement.classList.add('dark');
+    })();
+  </script>
+  <title>Open-Source Telegram Cloud Storage System</title>
+  <meta name="description" content="An open-source cloud storage platform using Telegram as underlying file-storage infrastructure, with a Flask REST API contract, SQLite metadata indexing, and a personal web dashboard." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Open-Source Telegram Cloud Storage System" />
+  <meta property="og:description" content="Your files. Your cloud. Powered by Telegram. Open-source cloud storage architecture with interactive visualizations and personal file management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
