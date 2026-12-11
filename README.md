@@ -4,7 +4,7 @@ A cloud storage web application that uses a private Telegram channel as its file
 
 ## Video 
 
-link - https://github.com/user-attachments/assets/577e7ac8-e268-4b61-ac8d-cb618eb085fd
+https://github.com/user-attachments/assets/57bba041-d62c-4bc0-bb92-d58f1b46d73e
 
 ## Features
 
